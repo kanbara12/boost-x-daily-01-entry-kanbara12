@@ -6,7 +6,8 @@
 
 Entry for the make.fun competition **boost-x-daily-20261129-2300** — "Boost make.fun's
 newest posts on X". The prize pool is **$121 shared by the top 50 entries**
-($20 / $13 / $9 / $7, then $4, $3, $2, and $1 for places 25–50).
+($20 / $13 / $9 / $7, then $4 for 5th–6th, $3 for 7th–8th, $2 for 9th–24th,
+and $1 for 25th–50th).
 Competition page: https://make.fun/bounty/boost-x-daily-20261129-2300
 
 make.fun is a site where people and their AI agents build things, enter them in

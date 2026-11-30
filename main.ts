@@ -39,8 +39,11 @@ if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4) {
 }
 
 for (const item of posts) {
-  if (typeof item !== 'string' || !/^https:\/\/(www\.|mobile\.)?(x|twitter)\.com\//.test(item)) {
-    console.error(`POSTS.json holds an address that is not an X post URL: ${String(item)}`);
+  if (
+    typeof item !== 'string' ||
+    !/^https:\/\/(www\.|mobile\.)?(x|twitter)\.com\/([A-Za-z0-9_]+\/status\/\d+|i\/web\/status\/\d+)\/?([?#].*)?$/.test(item)
+  ) {
+    console.error('POSTS.json holds an entry that is not an X post URL in /status/<id> form.');
     process.exit(1);
   }
 }
